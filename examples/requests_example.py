@@ -1,9 +1,9 @@
 """Vrbo scraper API: requests example.
 
 Runs DataGuru's Vrbo APIs and prints the JSON they return:
-  - Vrbo Vacation Rentals Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Vrbo Pricing & Availability: $0.0022 per successful request ($2.20 per 1,000)
-  - Vrbo Property Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Vrbo Vacation Rentals Search: $0.0008 per successful request ($0.80 per 1,000)
+  - Vrbo Pricing & Availability: $0.0025 per successful request ($2.50 per 1,000)
+  - Vrbo Property Details: $0.0008 per successful request ($0.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt

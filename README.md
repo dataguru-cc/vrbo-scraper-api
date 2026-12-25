@@ -2,15 +2,15 @@
 
 Scrape Vrbo with a JSON API. This repo has working Python examples for DataGuru's Vrbo scraper APIs: Vrbo Vacation Rentals Search, Vrbo Pricing & Availability and Vrbo Property Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Vrbo APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Vrbo Vacation Rentals Search](#vrbo-vacation-rentals-search) | Search vacation rentals, beach houses, and cabins on Vrbo with pricing and photos. | $0.0012 | [https://dataguru.cc/apis/vrbo-search/](https://dataguru.cc/apis/vrbo-search/) |
-| [Vrbo Pricing & Availability](#vrbo-pricing-availability) | Get live rental rate quotes, cleaning fees, service fees, and date availability from Vrbo. | $0.0022 | [https://dataguru.cc/apis/vrbo-pricing-availability/](https://dataguru.cc/apis/vrbo-pricing-availability/) |
-| [Vrbo Property Details](#vrbo-property-details) | Extract Vrbo rental property details, amenities, host badge, house rules, and room configurations. | $0.0022 | [https://dataguru.cc/apis/vrbo-details/](https://dataguru.cc/apis/vrbo-details/) |
+| [Vrbo Vacation Rentals Search](#vrbo-vacation-rentals-search) | Search vacation rentals, beach houses, and cabins on Vrbo with pricing and photos. | $0.0008 | [https://dataguru.cc/apis/vrbo-search/](https://dataguru.cc/apis/vrbo-search/) |
+| [Vrbo Pricing & Availability](#vrbo-pricing-availability) | Get live rental rate quotes, cleaning fees, service fees, and date availability from Vrbo. | $0.0025 | [https://dataguru.cc/apis/vrbo-pricing-availability/](https://dataguru.cc/apis/vrbo-pricing-availability/) |
+| [Vrbo Property Details](#vrbo-property-details) | Extract Vrbo rental property details, amenities, host badge, house rules, and room configurations. | $0.0008 | [https://dataguru.cc/apis/vrbo-details/](https://dataguru.cc/apis/vrbo-details/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search vacation rentals, beach houses, and cabins on Vrbo with pricing and photos.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/vrbo-search/
 - Documentation: https://dataguru.cc/documentation/vrbo-search/
@@ -122,7 +122,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get live rental rate quotes, cleaning fees, service fees, and date availability from Vrbo.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/pricing-availability`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0025 per successful request ($2.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/vrbo-pricing-availability/
 - Documentation: https://dataguru.cc/documentation/vrbo-pricing-availability/
@@ -216,7 +216,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract Vrbo rental property details, amenities, host badge, house rules, and room configurations.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/vrbo-details/
 - Documentation: https://dataguru.cc/documentation/vrbo-details/
