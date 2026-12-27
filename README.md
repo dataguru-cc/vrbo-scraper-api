@@ -46,7 +46,7 @@ Search vacation rentals, beach houses, and cabins on Vrbo with pricing and photo
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/search`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/vrbo-search/
 - Documentation: https://dataguru.cc/documentation/vrbo-search/
 
@@ -123,7 +123,7 @@ Get live rental rate quotes, cleaning fees, service fees, and date availability 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/pricing-availability`
 - Price: $0.0025 per successful request ($2.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/vrbo-pricing-availability/
 - Documentation: https://dataguru.cc/documentation/vrbo-pricing-availability/
 
@@ -217,7 +217,7 @@ Extract Vrbo rental property details, amenities, host badge, house rules, and ro
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/details`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/vrbo-details/
 - Documentation: https://dataguru.cc/documentation/vrbo-details/
 
